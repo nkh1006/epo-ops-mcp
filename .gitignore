@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# 키와 비밀값
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+keys/
+
+*.log
+*.stackdump
