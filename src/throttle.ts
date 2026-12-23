@@ -23,7 +23,7 @@ export function parseRetryAfter(value: string | null): number {
 }
 
 /**
- * EPO 는 응답마다 서비스별 1분 허용 횟수를 알려 주고, 붐비면 줄인다.
+ * EPO는 응답마다 서비스별 1분 허용 횟수를 알려 주고, 붐비면 줄인다.
  * 서버가 여러 대라 응답마다 값이 다를 수 있어, 공식 문서의 권고대로 최근 1분 중 가장 낮은 값에 맞춘다.
  */
 export class Throttle {

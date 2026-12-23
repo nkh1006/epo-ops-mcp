@@ -2,7 +2,7 @@ import { find, first, list, type Node, text } from "./xml.js";
 
 export const date = (value: string): string => value.replace(/^(\d{4})(\d{2})(\d{2})$/, "$1-$2-$3");
 
-/** 같은 문헌이 docdb·epodoc·original 형식으로 겹쳐 오므로 docdb 하나만 골라 EP1000000A1 로 적는다. */
+/** 같은 문헌이 docdb·epodoc·original 형식으로 겹쳐 오므로 docdb 하나만 골라 EP1000000A1로 적는다. */
 function documentId(ref: Node | undefined): { number: string; date: string } | undefined {
   const ids = find(ref, "document-id");
   const id = ids.find((n) => n["@document-id-type"] === "docdb") ?? ids[0];

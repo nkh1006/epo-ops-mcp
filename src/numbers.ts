@@ -6,7 +6,7 @@ export interface PatentNumber {
   kind?: string;
 }
 
-/** EP1000000A1, EP.1000000.A1, US 2020/0123456 A1, KR 10-2023-0012345 처럼 적은 공보번호를 EPO 형식으로 맞춘다. */
+/** EP1000000A1, EP.1000000.A1, US 2020/0123456 A1, KR 10-2023-0012345처럼 적은 공보번호를 EPO 형식으로 맞춘다. */
 export function parseNumber(input: string): PatentNumber {
   const compact = input.trim().toUpperCase().replace(/[\s.,/-]/g, "");
   const match = /^([A-Z]{2})([A-Z]{0,2}\d{1,13})([A-Z]\d?)?$/.exec(compact);
